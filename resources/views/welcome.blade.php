@@ -24,8 +24,9 @@
                     <a href="{{ $phoneLink }}" class="btn-outline">Anrufen: {{ $content['contact']['phone'] }}</a>
                 </div>
             </div>
-            <div style="position:relative;aspect-ratio:5/4;border-radius:18px;overflow:hidden;background:repeating-linear-gradient(135deg,oklch(0.33 0.08 262) 0 12px,oklch(0.31 0.08 262) 12px 24px);display:flex;align-items:center;justify-content:center">
-                <span class="mono" style="color:oklch(0.75 0.05 262)">Foto: Unterrichtssituation</span>
+            <div style="position:relative;aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:oklch(0.33 0.08 262)">
+                <img src="{{ asset('images/team.jpg') }}" alt="Das Team des Lehrerkreises in den Räumen in der Bachstraße" width="1600" height="900" style="display:block;width:100%;height:100%;object-fit:cover">
+
                 <div style="position:absolute;left:20px;bottom:20px;background:#fff;color:oklch(0.24 0.05 262);border-radius:12px;padding:16px 20px;display:flex;gap:14px;align-items:center;box-shadow:0 12px 32px rgba(0,0,0,0.18)">
                     <span style="font-weight:800;font-size:34px;letter-spacing:-0.03em">{{ $content['hero']['badge_value'] }}</span>
                     <span style="font-size:14px;line-height:1.35;color:oklch(0.45 0.03 262)">{!! nl2br(e($content['hero']['badge_text'])) !!}</span>
